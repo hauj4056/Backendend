@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Simple Web App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>ASTUMSJ Bootcamp Project Tracker</h1>
+
+    <!-- PROJECT FORM -->
+    <section class="form-section">
+      <h2>Add New Project</h2>
+      <form id="project-form">
+        <label>
+          Project Name
+          <input type="text" id="name" required />
+        </label>
+        <label>
+          Description
+          <textarea id="description" required></textarea>
+        </label>
+        <label>
+          Status
+          <select id="status" required>
+            <option value="ongoing">Ongoing</option>
+            <option value="completed">Completed</option>
+          </select>
+        </label>
+        <button type="submit">Add Project</button>
+      </form>
+    </section>
+
+    <!-- PROJECT LIST -->
+    <section class="list-section">
+      <h2>Projects</h2>
+      <div id="projects-list" class="projects-grid">
+        <!-- PROJECT CARDS WILL BE RENDERED HERE -->
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+
+</body>
+</html>
